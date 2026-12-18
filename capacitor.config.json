@@ -1,0 +1,6 @@
+{
+  "appId": "com.storemanager.app",
+  "appName": "จัดการร้านค้า",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
